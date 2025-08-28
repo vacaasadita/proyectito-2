@@ -1,0 +1,167 @@
+.header {
+  background-image: url(../img/fondo.webp);
+  background-position: center top;
+  background-size: cover;
+  color: #fff;
+  position: relative;
+  min-height: 85vh;
+}
+
+.menu__principal {
+  display: flex;
+  max-width: 1100px;
+  width: 100%;
+  justify-content: space-evenly;
+  z-index: 39;
+  position: fixed;
+  top: 0;
+  background-color: var(--primary-color);
+  height: 50px;
+  box-sizing: border-box;
+  align-items: center;
+}
+
+.links, .social {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: none;
+}
+
+.links a {
+  color: #fff;
+  font-size: 1.3rem;
+  padding: 5px 15px;
+  border-radius: 10px;
+  margin-right: 10px;
+  }
+
+  .links li:nth-child(3) a {
+    box-sizing: border-box;
+    background-color: var(--secundary-color);
+    padding: 3px 20px;
+    transition: .2s ease all;
+    margin-right: 0;
+  }
+
+  .links li:nth-child(3) a:hover {
+    background-color: rgba(255,255,255,0.2);
+  }
+
+  .links a:hover {
+  background-color: rgba(255,255,255,0.2);
+  }
+
+.social {
+  display: none;
+}
+
+.header__contenido {
+  padding-top: 15rem;
+  text-align: center;
+  z-index: 29;
+  position: relative;
+}
+
+.header__contenido > * {
+  margin-bottom: 20px;
+}
+
+.onda {
+  position: absolute;
+  bottom: 0;
+  z-index: 19;
+}
+
+.header__filtro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(45deg,  var(--secundary-color),var(--primary-color-dark),var(--secundary-color));
+  z-index: 9;
+  opacity: 0.5;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.header__contenido h1 {
+  font-family: "Baloo2-Bold";
+  color: var(--secundary-color-dark);
+  line-height: 30px;
+  font-size: 2rem;
+}
+
+.header__contenido h4 {
+  font-family: "Quicksand_Book";
+  color: #fff;
+}
+
+.descubre__mas {
+  background-color: var(--secundary-color);
+  border: 0;
+  border-radius: 20px;
+  color: #fff;
+  display: inline-block;
+  padding: 5px 10px;
+  margin: auto 1px;
+}
+
+.descubre__mas:hover {
+  background-color: var(--primary-color);
+  cursor: url(../img/cursor_pointer.webp), pointer;
+  font-weight: bold;
+}
+
+@media screen and (min-width:700px) {
+  
+  .social i {
+  color: #fff;
+  font-size: 1rem;
+  padding: 7px 25px;
+  border-radius: 10px;
+  }
+
+  .social i:hover {
+  background-color: #ccc5;
+  }
+
+  .links a {
+  color: #fff;
+  font-size: 1rem;
+  padding: 7px 25px;
+  border-radius: 10px;
+  }
+
+  .links li:nth-child(3) a {
+    box-sizing: border-box;
+    background-color: var(--secundary-color);
+    padding: 7px 40px;
+    transition: .2s ease all;
+  }
+
+  .links li:nth-child(3) a:hover {
+  background-color: rgba(255,255,255,0.2);
+  }
+
+  .links a:hover {
+  background-color: rgba(255,255,255,0.2);
+  }
+
+  .logo {
+  height: 100%;
+  filter: drop-shadow(0 0 2px var(--secundary-color-dark));
+  display: block;
+  object-fit: cover;
+  }
+
+  .social {
+    display: flex;
+  }
+}

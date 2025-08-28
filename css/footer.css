@@ -1,0 +1,96 @@
+.footer__fondo {
+  background-color: #333;
+  padding: 20px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.footer__contenedor {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  justify-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer__card {
+  max-width: 300px;
+  width: 100%;
+  text-align: left;
+  text-align: center;
+}
+
+.footer__social {
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.footer__social i {
+  padding: 7px;
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  font-size: 1.1rem;
+  transition: all .2s ease;
+}
+
+.footer__social .bi-facebook:hover  {
+  background-color: #48e4;
+}
+
+.footer__social .bi-tiktok:hover {
+  background-color: #ff4c61;
+}
+
+.footer__social .bi-linkedin:hover {
+  background-color: #0077b5;
+}
+
+.footer__card h3 {
+  color: #ffffff;
+  margin-bottom: 20px ;
+  font-weight: bold;
+  text-decoration: 3px underline #ff4c61;
+}
+
+.footer__card li {
+  margin-bottom: 5px;
+}
+
+.footer__card a {
+  color: #eee;
+}
+
+.enlaces__flash:hover {
+  color: #48e;
+}
+
+.footer__card a i {
+  margin-right: 10px;
+}
+
+.footer__card p {
+  color: #eee;
+}
+
+.footer__bottom {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer__bottom p {
+  color: #eee;
+}
+
+.footer__bottom p a {
+  color: #fff;
+  transition: all .3s ease;
+  
+}
+
+.footer__bottom p:nth-child(2) a:hover {
+  color: #48e; 
+}
